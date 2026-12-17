@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carent - Car Rental</title>
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+
+    <div class="page" id="home">
+        <div class="black-square"></div>
+        
+        <header class="header">
+            <div class="logo">CARENT</div>
+            <nav class="navbar">
+                <a href="#home">Главная</a>
+                <a href="#about">О нас</a>
+                <a href="#booking">Бронирование</a>
+                <a href="#cars">Машины</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+            <a href="#" class="auth-btn">Войти | Зарегистрироваться</a>
+            <button class="burger" aria-label="Меню">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+        </header>
+        
+        <div class="hero-text">
+            <h1>Наслаждайтесь своей жизнью с<br>нашими комфортабельными автомобилями.</h1>
+            <p>Компания Carent готова предложить вам лучшие услуги по аренде автомобилей.</p>
+            <a href="#about" class="btn">Исследуйте прямо сейчас</a>
+        </div>
+
+        <section class="image-wrapper social-menu">
+            <img src="img/Social Menu.png" alt="Social Menu">
+        </section>
+
+        <section class="image-wrapper car-image-wrapper">
+            <img src="img/Main Picture.png" alt="Luxury Car Rental" class="car-image">
+        </section>
+    </div>
+
+    <section class="about-us" id="about">
+        <div class="about-container">
+            <h2 class="about-title">О нас</h2>
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="img/lamba.png" alt="Orange Sports Car">
+                </div>
+                <div class="about-content">
+                    <p>Мы специализированная команда, специализирующаяся на предоставлении надежных услуг по прокату автомобилей. Одним из преимуществ аренды автомобиля у нас является конкурентоспособные и прозрачные цены. Мы предоставляем такие услуги, как комплексное страхование....</p>
+                    <a href="#" class="read-more">Подробнее</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+        
+        <div class="booking-header-area">
+            <h2 class="booking-title">Забронировать сейчас</h2>
+        </div>
+
+        <div class="booking-form-area">
+            <div class="booking-container">
+                <form class="booking-form">
+                    
+                    <div class="input-group">
+                        <img src="icon/gps.png" alt="icon" class="input-icon">
+                        <select class="custom-select">
+                            <option value="" disabled selected hidden>Место получения</option>
+                            <option value="1">Нью-Йорк</option>
+                            <option value="2">Лос Анджелес</option>
+                            <option value="3">Маями</option>
+                        </select>
+                        <img src="icon/arrow-down.png" alt="arrow" class="arrow-icon">
+                    </div>
+
+                    <div class="input-group">
+                        <img src="icon/calendar.png" alt="icon" class="input-icon">
+                        <input type="text" placeholder="Дата получения" onfocus="(this.type='date')" onblur="(this.type='text')">
+                        <img src="icon/arrow-down.png" alt="arrow" class="arrow-icon">
+                    </div>
+
+                    <div class="input-group">
+                        <img src="icon/calendar.png" alt="icon" class="input-icon">
+                        <input type="text" placeholder="Дата возврата" onfocus="(this.type='date')" onblur="(this.type='text')">
+                        <img src="icon/arrow-down.png" alt="arrow" class="arrow-icon">
+                    </div>
+
+                    <div class="input-group">
+                        <img src="icon/car.png" alt="icon" class="input-icon">
+                        <select class="custom-select">
+                            <option value="" disabled selected hidden>Тип машины</option>
+                            <option value="suv">SUV</option>
+                            <option value="sedan">Sedan</option>
+                            <option value="sport">Mini Couope</option>
+                        </select>
+                        <img src="icon/arrow-down.png" alt="arrow" class="arrow-icon">
+                    </div>
+
+                    <div class="input-group">
+                        <img src="icon/clock.png" alt="icon" class="input-icon">
+                        <input type="text" placeholder="Время получения" onfocus="(this.type='time')" onblur="(this.type='text')">
+                        <img src="icon/arrow-down.png" alt="arrow" class="arrow-icon">
+                    </div>
+
+                    <div class="input-group">
+                        <img src="icon/clock.png" alt="icon" class="input-icon">
+                        <input type="text" placeholder="Время возврата" onfocus="(this.type='time')" onblur="(this.type='text')">
+                        <img src="icon/arrow-down.png" alt="arrow" class="arrow-icon">
+                    </div>
+
+                    <button type="submit" class="submit-btn">Забронировать сейчас</button>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-cars" id="cars">
+        <div class="featured-container">
+            
+            <h2 class="featured-title">Наши популярные автомобили</h2>
+
+            <div class="cars-grid">
+                
+                <div class="car-card">
+                    <div class="car-image-box">
+                        <img src="img/car2.png" alt="Jeep XD">
+                    </div>
+                    <div class="car-info">
+                        <h3 class="car-name">Jeep XD</h3>
+                        <div class="car-specs">
+                            <span><img src="icon/people.png" alt="seats" class="spec-icon"> 5</span>
+                            <span><img src="icon/gas-station.png" alt="fuel" class="spec-icon"> Бензин</span>
+                            <span><img src="icon/carlogo.png" alt="type" class="spec-icon"> SUV</span>
+                        </div>
+                        <div class="car-footer">
+                            <div class="car-price">
+                                <span class="price-label">Дневная ставка от</span>
+                                <span class="price-value">$200</span>
+                            </div>
+                            <button class="book-card-btn">Забронировать сейчас</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card">
+                    <div class="car-image-box">
+                        <img src="img/car3.png" alt="Ferrari Enzo">
+                    </div>
+                    <div class="car-info">
+                        <h3 class="car-name">McLaren 720S</h3>
+                        <div class="car-specs">
+                            <span><img src="icon/people.png" alt="seats" class="spec-icon"> 2</span>
+                            <span><img src="icon/gas-station.png" alt="fuel" class="spec-icon">Электрический</span>
+                            <span><img src="icon/carlogo.png" alt="type" class="spec-icon"> Sedan</span>
+                        </div>
+                        <div class="car-footer">
+                            <div class="car-price">
+                                <span class="price-label">Дневная ставка от</span>
+                                <span class="price-value">$340</span>
+                            </div>
+                            <button class="book-card-btn">Забронировать сейчас</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card">
+                    <div class="car-image-box">
+                        <img src="img/car1.png" alt="Fiat Cope">
+                    </div>
+                    <div class="car-info">
+                        <h3 class="car-name">Mini Couper</h3>
+                        <div class="car-specs">
+                            <span><img src="icon/people.png" alt="seats" class="spec-icon"> 4</span>
+                            <span><img src="icon/gas-station.png" alt="fuel" class="spec-icon"> Бензин</span>
+                            <span><img src="icon/carlogo.png" alt="type" class="spec-icon"> Mini coupe</span>
+                        </div>
+                        <div class="car-footer">
+                            <div class="car-price">
+                                <span class="price-label">Дневная ставка от</span>
+                                <span class="price-value">$167</span>
+                            </div>
+                            <button class="book-card-btn">Забронировать сейчас</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pagination">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="premium-services">
+        <div class="services-container">
+            
+            <div class="services-header">
+                <h2 class="services-title">Наши первоклассные услуги</h2>
+                <p class="services-desc">Carent - авторитетная компания по прокату автомобилей, которая предлагает<br>широкий спектр полезных услуг на любой вкус.</p>
+            </div>
+
+            <div class="services-grid">
+                
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <img src="icon/refresh-right-square.png" alt="24 Hours Support">
+                    </div>
+                    <h3 class="service-card-title">24-часовая поддержка</h3>
+                    <p class="service-card-text">Мы поддерживаем вас<br>в любое время суток.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <img src="icon/medal-star.png" alt="Qualified Assurance">
+                    </div>
+                    <h3 class="service-card-title">Квалифицированная гарантия</h3>
+                    <p class="service-card-text">Все автомобили имеют<br>действующая страховка.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <img src="icon/gps1.png" alt="GPS on Cars">
+                    </div>
+                    <h3 class="service-card-title">GPS на автомобилях</h3>
+                    <p class="service-card-text">Все автомобили оснащены<br>Навигационная система GPS.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews-section">
+        <div class="reviews-container">
+            
+            <h2 class="reviews-title">Что говорят наши Клиенты?</h2>
+
+            <div class="reviews-slider-wrapper">
+                
+                <button class="review-arrow prev-arrow">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                </button>
+
+                <div class="reviews-grid">
+                    
+                    <div class="review-card">
+                        <div class="review-avatar">
+                            <img src="img/Woman.png" alt="Kristin Watson">
+                        </div>
+                        <h3 class="review-name">Кристина Ватсон</h3>
+                        <p class="review-text">Я арендовала машину для недельной поездки из Карента по рекомендации моего друга. На самом деле, я ими довольна.</p>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-avatar">
+                            <img src="img/Man.png" alt="Robert Fox">
+                        </div>
+                        <h3 class="review-name">Роберт Фокс</h3>
+                        <p class="review-text">Во время моей последней поездки я пользовался спортивным автомобилем Carent. Машина была полностью чистой, и в ней было достаточно бензина.</p>
+                    </div>
+
+                </div>
+
+                <button class="review-arrow next-arrow">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-section">
+        <div class="stats-container">
+            
+            <div class="stat-item">
+                <h2 class="stat-number">450+</h2>
+                <p class="stat-label">Автомобили в Аренду</p>
+            </div>
+
+            <div class="stat-item">
+                <h2 class="stat-number">800+</h2>
+                <p class="stat-label">Счастливых клиентов</p>
+            </div>
+
+            <div class="stat-item">
+                <h2 class="stat-number">750+</h2>
+                <p class="stat-label">Пунктов сдачи в аренду</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact-section" id="contacts">
+        <div class="contact-container">
+            <h2 class="contact-title">Связаться с нами</h2>
+            
+            <div class="contact-card">
+                <div class="contact-form-box">
+                    <form action="#">
+                        <input type="text" placeholder="Ваше имя*" required>
+                        <input type="email" placeholder="Ваш Email*" required>
+                        <textarea placeholder="Ваше сообщение" rows="5"></textarea>
+                        <button type="submit" class="send-btn">Отправить сообщение</button>
+                    </form>
+                </div>
+
+                <div class="contact-image-box">
+                    <img src="img/end.png" alt="Handing over car keys">
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="phone-strip">
+        <p>Нужна помощь в аренде автомобиля? Пожалуйста, позвоните<a href="tel: +13334445555"> +1-333-444-5555</a></p>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo">CARENT</div>
+            
+            <div class="footer-socials">
+                <img src="img/Socials End.png" alt="Socials" class="socials-img">
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
